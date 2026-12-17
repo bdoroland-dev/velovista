@@ -1,0 +1,11 @@
+[build]
+  publish = "public"
+  edge_functions = "netlify/edge-functions"
+
+[[edge_functions]]
+  function = "velovista"
+  path = "/api/*"
+
+[[edge_functions]]
+  function = "velovista"
+  path = "/auth/*"

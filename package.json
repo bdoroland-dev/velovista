@@ -1,0 +1,8 @@
+{
+  "name": "velovista-netlify",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "netlify deploy --prod"
+  }
+}
